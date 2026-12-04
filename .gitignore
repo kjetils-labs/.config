@@ -56,3 +56,5 @@ systemd/*
 Thunar/*
 xfce4/*
 pamcli/*
+
+opencode/*
