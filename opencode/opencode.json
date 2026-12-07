@@ -1,0 +1,33 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": false,
+  "enabled_providers": [
+    "goophy"
+  ],
+  "model": "goophy/nhn-coder",
+  "provider": {
+    "goophy": {
+      "models": {
+        "nhn-coder": {
+          "name": "nhn-coder"
+        },
+        "nhn-large": {
+          "name": "nhn-large"
+        },
+        "nhn-medium": {
+          "name": "nhn-medium"
+        }
+      },
+      "name": "Goophy",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:22434/v1"
+      }
+    }
+  },
+  "share": "disabled",
+  "skills": ["~/.copilot/skills", "~/.copilot/caveman/skills"],
+  "instructions": [
+    "~/.config/opencode/instructions/*.md"
+  ]
+}
